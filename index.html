@@ -1,0 +1,660 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>台北 3天2夜 ｜ 8人自由行 ｜ 2026/07/31–08/02（綜合版）</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,500&family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@500;700;900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f6f1e8;
+    --paper:#fffdf8;
+    --ink:#211d18;
+    --ink-soft:#6a6256;
+    --line:#ddd4c5;
+    --line-soft:#ebe4d6;
+    --gold:#a9772f;
+    --d1:#c0552f;   /* Day1 西區·老街夜市 */
+    --d2:#1f6f86;   /* Day2 信義·都會 */
+    --d3:#5a7d3f;   /* Day3 北投·自然 */
+    --warn-bg:#fbf3e4;
+    --warn-line:#ecdcbe;
+    --shadow:0 1px 2px rgba(33,29,24,.05), 0 8px 28px -12px rgba(33,29,24,.18);
+    --serif:'Noto Serif TC',serif;
+    --sans:'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif;
+    --disp:'Fraunces',var(--serif);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:var(--sans);
+    color:var(--ink);
+    background:
+      radial-gradient(1200px 500px at 80% -10%, rgba(192,85,47,.06), transparent 60%),
+      radial-gradient(1000px 500px at -10% 20%, rgba(31,111,134,.05), transparent 55%),
+      var(--bg);
+    line-height:1.7;
+    -webkit-font-smoothing:antialiased;
+    text-rendering:optimizeLegibility;
+  }
+  .wrap{max-width:920px;margin:0 auto;padding:0 18px}
+
+  /* ---------- HERO ---------- */
+  header.hero{padding:46px 0 26px;position:relative}
+  .kicker{font-family:var(--disp);font-style:italic;font-weight:500;letter-spacing:.04em;color:var(--gold);font-size:clamp(15px,2.4vw,18px)}
+  h1{font-family:var(--serif);font-weight:900;line-height:1.04;letter-spacing:-.01em;font-size:clamp(40px,9vw,76px);margin:.12em 0 .18em}
+  h1 .yr{display:block;font-family:var(--disp);font-weight:400;font-size:clamp(18px,4vw,26px);color:var(--ink-soft);letter-spacing:.02em;margin-top:.35em}
+  .hero-meta{display:flex;flex-wrap:wrap;gap:8px 10px;margin-top:14px}
+  .chip{font-size:13.5px;font-weight:500;background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:5px 13px;color:var(--ink-soft)}
+  .chip b{color:var(--ink);font-weight:700}
+  .legend{display:flex;flex-wrap:wrap;gap:14px;margin-top:20px;padding-top:18px;border-top:1px solid var(--line)}
+  .legend span{display:inline-flex;align-items:center;gap:7px;font-size:13px;color:var(--ink-soft)}
+  .legend i{width:11px;height:11px;border-radius:3px;display:inline-block}
+  .weather{margin-top:18px;background:var(--warn-bg);border:1px solid var(--warn-line);border-left:4px solid var(--gold);border-radius:10px;padding:12px 15px;font-size:13.5px;color:#6b5526}
+  .weather b{color:#553f17}
+  .weather a{color:var(--gold);font-weight:700;text-decoration:none;border-bottom:1px solid currentColor}
+  .tools{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+  .tool-btn{font-family:var(--sans);font-size:13px;font-weight:600;color:var(--ink);background:var(--paper);border:1px solid var(--line);border-radius:9px;padding:8px 14px;cursor:pointer;transition:.18s;display:inline-flex;align-items:center;gap:7px}
+  .tool-btn:hover{border-color:var(--gold);color:var(--gold);transform:translateY(-1px)}
+  .tool-btn.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+
+  /* ---------- STICKY NAV ---------- */
+  nav.bar{position:sticky;top:0;z-index:50;background:rgba(246,241,232,.86);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);margin-top:8px}
+  .bar-in{max-width:920px;margin:0 auto;display:flex;gap:6px;overflow-x:auto;padding:9px 14px;scrollbar-width:none}
+  .bar-in::-webkit-scrollbar{display:none}
+  .bar-in a{flex:0 0 auto;font-size:13.5px;font-weight:600;color:var(--ink-soft);text-decoration:none;padding:6px 12px;border-radius:8px;white-space:nowrap;display:inline-flex;align-items:center;gap:6px;transition:.2s}
+  .bar-in a i{width:8px;height:8px;border-radius:50%}
+  .bar-in a:hover{background:var(--line-soft);color:var(--ink)}
+  .bar-in a.active{background:var(--ink);color:#fff}
+  .bar-in a.active i{box-shadow:0 0 0 2px rgba(255,255,255,.5)}
+
+  /* ---------- SECTIONS ---------- */
+  section{scroll-margin-top:64px;padding:34px 0 10px}
+  .sec-head{display:flex;align-items:baseline;gap:12px;margin-bottom:18px}
+  .sec-head h2{font-family:var(--serif);font-weight:700;font-size:clamp(22px,4.4vw,30px);letter-spacing:-.01em}
+  .sec-head .en{font-family:var(--disp);font-style:italic;color:var(--gold);font-size:14px}
+
+  /* ---------- LODGING CARDS ---------- */
+  .stay-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  .stay{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:18px;box-shadow:var(--shadow);position:relative;overflow:hidden}
+  .stay.top{border-color:var(--gold);box-shadow:0 10px 30px -12px rgba(169,119,47,.35)}
+  .stay.top::before{content:"基地首選";position:absolute;top:0;right:0;background:var(--gold);color:#fff;font-size:11px;font-weight:700;padding:4px 12px;border-bottom-left-radius:10px;letter-spacing:.08em}
+  .stay h3{font-family:var(--serif);font-size:19px;font-weight:700}
+  .stay .mrt-tag{font-size:12px;color:var(--ink-soft);font-weight:500;margin:2px 0 10px}
+  .stay p{font-size:13.5px;color:var(--ink-soft);min-height:44px}
+  .stay .price{margin-top:12px;padding-top:11px;border-top:1px dashed var(--line);font-family:var(--disp);font-weight:600;color:var(--ink);font-size:15.5px}
+  .stay .price small{font-family:var(--sans);font-weight:400;color:var(--ink-soft);font-size:12px}
+  .note-line{margin-top:13px;font-size:13px;color:var(--ink-soft);background:var(--line-soft);border-radius:9px;padding:10px 13px}
+  .note-line b{color:var(--ink)}
+
+  /* ---------- DAY ---------- */
+  .day{--accent:var(--d1);margin-top:30px}
+  .day-head{border-radius:16px 16px 0 0;padding:20px 20px 17px;color:#fff;position:relative;overflow:hidden;
+    background:linear-gradient(135deg,color-mix(in srgb,var(--accent) 92%,#000 0%),color-mix(in srgb,var(--accent) 70%,#000 18%))}
+  .day-head .dnum{font-family:var(--disp);font-style:italic;font-weight:600;font-size:clamp(34px,8vw,52px);line-height:.9;opacity:.95}
+  .day-head .dwhen{font-size:13.5px;font-weight:600;opacity:.92;letter-spacing:.02em;margin-top:6px}
+  .day-head .dtitle{font-family:var(--serif);font-weight:700;font-size:clamp(20px,4.6vw,27px);margin-top:3px}
+  .day-head .dnarr{font-size:13.5px;opacity:.9;margin-top:6px;max-width:46ch}
+  .day-head .dots{position:absolute;top:20px;right:20px;display:flex;gap:6px}
+  .day-head .dots b{width:8px;height:8px;border-radius:50%;background:rgba(255,255,255,.55)}
+
+  .stops{background:var(--paper);border:1px solid var(--line);border-top:none;border-radius:0 0 16px 16px;padding:8px 16px 18px;box-shadow:var(--shadow)}
+  .stop{display:flex;gap:14px;padding:16px 2px 4px;position:relative}
+  .rail{flex:0 0 14px;display:flex;justify-content:center;position:relative}
+  .rail::before{content:"";position:absolute;top:6px;bottom:-22px;width:2px;background:var(--line);border-radius:2px}
+  .stop:last-child .rail::before{display:none}
+  .dot{width:14px;height:14px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 3px var(--paper),0 0 0 4px color-mix(in srgb,var(--accent) 35%,transparent);margin-top:5px;z-index:1}
+  .dot.soft{background:var(--paper);border:2px solid var(--line);box-shadow:0 0 0 3px var(--paper)}
+  .dot.opt{background:var(--paper);border:2px dashed var(--accent);box-shadow:0 0 0 3px var(--paper)}
+  .card-body{flex:1;min-width:0}
+  .ctop{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+  .time{font-family:var(--disp);font-weight:600;font-size:19px;color:var(--accent);line-height:1}
+  .dur{font-size:11.5px;color:var(--ink-soft);background:var(--line-soft);padding:2px 8px;border-radius:6px}
+  .rate{margin-left:auto;font-size:12.5px;color:var(--gold);font-weight:700}
+  .rate::before{content:"★ "}
+  .place{font-family:var(--serif);font-weight:700;font-size:18px;margin:4px 0 2px;line-height:1.35}
+  .tags{display:inline-flex;gap:6px;flex-wrap:wrap;vertical-align:middle;margin-left:4px}
+  .tag{font-size:10.5px;font-weight:700;letter-spacing:.04em;padding:2px 7px;border-radius:5px;background:color-mix(in srgb,var(--accent) 12%,transparent);color:color-mix(in srgb,var(--accent) 78%,#000)}
+  .tag.opt{background:transparent;border:1px dashed var(--accent);color:color-mix(in srgb,var(--accent) 78%,#000)}
+  .hours{font-size:12px;color:var(--ink-soft)}
+  .hours.warn{color:#b4541f;font-weight:600}
+  .note{font-size:14px;color:#403a31;margin-top:6px}
+  .mrow{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:10px}
+  .mrt{font-size:12.5px;color:var(--ink-soft);background:var(--line-soft);border-radius:7px;padding:5px 10px}
+  .mrt::before{content:"🚇 "}
+  .maps-btn{margin-left:auto;font-size:12.5px;font-weight:700;text-decoration:none;color:#fff;background:var(--accent);padding:6px 13px;border-radius:8px;transition:.2s;white-space:nowrap}
+  .maps-btn:hover{filter:brightness(1.08);transform:translateY(-1px)}
+  .maps-btn::after{content:" ↗"}
+  .stop.logi .card-body{opacity:.9}
+  .stop.logi .place{font-size:16px;color:var(--ink-soft);font-family:var(--sans);font-weight:700}
+
+  /* 替代行程 / 選配方塊 */
+  .alt-box{margin:14px 2px 6px;border:1px dashed var(--accent);border-radius:12px;padding:14px 16px;background:color-mix(in srgb,var(--accent) 5%,transparent)}
+  .alt-box .alt-h{font-family:var(--serif);font-weight:700;font-size:14.5px;color:color-mix(in srgb,var(--accent) 80%,#000);display:flex;align-items:center;gap:8px}
+  .alt-box .alt-h .b{font-size:10.5px;font-weight:700;letter-spacing:.05em;background:var(--accent);color:#fff;padding:2px 8px;border-radius:5px}
+  .alt-box p{font-size:13px;color:#403a31;margin-top:7px}
+  .alt-box a{color:color-mix(in srgb,var(--accent) 80%,#000);font-weight:700;text-decoration:none;border-bottom:1px solid currentColor}
+
+  /* ---------- INFO TABLES ---------- */
+  .tbl-card{background:var(--paper);border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:var(--shadow)}
+  .tbl-card + .tbl-card{margin-top:16px}
+  .table-scroll{overflow-x:auto}
+  table{width:100%;border-collapse:collapse;font-size:14px}
+  th,td{text-align:left;padding:12px 15px;border-bottom:1px solid var(--line-soft);vertical-align:top}
+  th{background:var(--line-soft);font-weight:700;font-size:12.5px;letter-spacing:.03em;color:var(--ink-soft);white-space:nowrap}
+  tr:last-child td{border-bottom:none}
+  td b{color:var(--ink)}
+  td.cost{font-family:var(--disp);font-weight:600;color:var(--d3);white-space:nowrap}
+  .pill{font-size:11px;font-weight:700;background:var(--gold);color:#fff;padding:2px 8px;border-radius:5px;white-space:nowrap}
+  .pill.gray{background:var(--ink-soft)}
+  .pill.alt{background:transparent;border:1px solid var(--gold);color:var(--gold)}
+  .stars{color:var(--gold);font-weight:700;white-space:nowrap}
+  tfoot td{background:#faf4e7;font-weight:700}
+  .tlink{color:var(--gold);font-weight:700;text-decoration:none;white-space:nowrap}
+  .tlink::after{content:" ↗"}
+  .grid-2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .cap{font-size:12px;color:var(--ink-soft);margin-top:9px}
+
+  /* ---------- FOOTER ---------- */
+  footer{margin-top:42px;padding:26px 0 50px;border-top:1px solid var(--line);text-align:center;color:var(--ink-soft);font-size:12.5px}
+  footer a{color:var(--gold);font-weight:600;text-decoration:none}
+  footer .big{font-family:var(--serif);font-size:16px;color:var(--ink);margin-bottom:6px}
+
+  /* ---------- REVEAL ---------- */
+  @keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+  .rv{animation:rise .7s cubic-bezier(.2,.7,.2,1) both}
+  .hero .kicker{animation:rise .6s .02s both}
+  h1{animation:rise .7s .08s both}
+  .hero-meta{animation:rise .7s .16s both}
+  .legend,.weather,.tools{animation:rise .7s .24s both}
+
+  /* ---------- 緊湊模式 ---------- */
+  body.dense .stop{padding:9px 2px 3px}
+  body.dense .day{margin-top:20px}
+  body.dense th,body.dense td{padding:8px 11px}
+  body.dense .note{margin-top:3px}
+  body.dense section{padding:22px 0 8px}
+  body.dense .stay p{min-height:0}
+
+  @media (max-width:720px){
+    .stay-grid{grid-template-columns:1fr}
+    .stay p{min-height:0}
+    .grid-2{grid-template-columns:1fr}
+    .rate{margin-left:0}
+  }
+
+  /* ---------- PRINT / PDF ---------- */
+  @media print{
+    :root{--shadow:none}
+    body{background:#fff;color:#000}
+    nav.bar,.tools,.maps-btn,.tlink::after,.maps-btn::after{display:none!important}
+    .wrap{max-width:100%;padding:0 8mm}
+    header.hero{padding:10mm 0 6mm}
+    h1{font-size:34px}
+    .weather{background:#fff;border:1px solid #999;color:#000}
+    section{padding:8px 0;break-inside:avoid}
+    .day,.stops,.tbl-card,.stay{break-inside:avoid;box-shadow:none}
+    .day-head{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+    .stay.top::before{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+    a{color:#000;text-decoration:none}
+    *{animation:none!important}
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="kicker">Taipei · Free &amp; Easy　·　綜合版</div>
+    <h1>台北 3天2夜<span class="yr">2026 / 07 / 31 — 08 / 02　·　週五～週日</span></h1>
+    <div class="hero-meta">
+      <span class="chip"><b>8人</b> 全成人</span>
+      <span class="chip">基地 <b>中山站</b></span>
+      <span class="chip">大眾交通 · 捷運為主</span>
+      <span class="chip">夜市 · 百貨 · 文青 · 自然</span>
+    </div>
+    <div class="legend">
+      <span><i style="background:var(--d1)"></i>Day 1　西區 · 老街夜市</span>
+      <span><i style="background:var(--d2)"></i>Day 2　信義 · 都會</span>
+      <span><i style="background:var(--d3)"></i>Day 3　北投 · 自然</span>
+    </div>
+    <div class="weather">
+      <b>季節提醒</b>　7–8 月台北 33–36°C、濕度高，午後常雷陣雨，且為颱風季。備折傘/雨衣、防曬與防蚊；出發前查
+      <a href="https://www.cwa.gov.tw/" target="_blank" rel="noopener">中央氣象署</a> 即時預報與颱風動態。
+    </div>
+    <div class="tools">
+      <button class="tool-btn" id="btnPrint">🖨 列印 / 另存 PDF</button>
+      <button class="tool-btn" id="btnDense">▤ 緊湊模式</button>
+    </div>
+  </div>
+</header>
+
+<nav class="bar">
+  <div class="bar-in">
+    <a href="#stay">住宿</a>
+    <a href="#d1"><i style="background:var(--d1)"></i>Day 1</a>
+    <a href="#d2"><i style="background:var(--d2)"></i>Day 2</a>
+    <a href="#d3"><i style="background:var(--d3)"></i>Day 3</a>
+    <a href="#move">接運</a>
+    <a href="#ticket">票券</a>
+    <a href="#food">餐飲</a>
+    <a href="#budget">預算</a>
+    <a href="#backup">備案</a>
+    <a href="#tips">注意</a>
+  </div>
+</nav>
+
+<main class="wrap">
+
+  <!-- ============ 住宿 ============ -->
+  <section id="stay">
+    <div class="sec-head"><h2>住宿</h2><span class="en">Stay · 4 rooms</span></div>
+
+    <div class="stay-grid">
+      <div class="stay top">
+        <h3>中山站</h3>
+        <div class="mrt-tag">捷運紅線 R ／ 綠線 G 交會</div>
+        <p>紅綠線交會、步行可達寧夏夜市與大稻埕，商旅密集、價位中段。本行程基地。</p>
+        <div class="price">NT$3,000–4,200 <small>/房·晚</small></div>
+      </div>
+      <div class="stay">
+        <h3>台北車站</h3>
+        <div class="mrt-tag">多線交會 · HSR/台鐵/機捷</div>
+        <p>轉乘最強、京站可寄行李，最後一天離站最順。周邊較繁雜商務。</p>
+        <div class="price">NT$2,800–4,500 <small>/房·晚</small></div>
+      </div>
+      <div class="stay">
+        <h3>西門町</h3>
+        <div class="mrt-tag">藍線 BL ／ 綠線 G</div>
+        <p>夜生活與購物、價位偏低、氛圍年輕；離北投較遠，週末較吵。</p>
+        <div class="price">NT$2,500–3,800 <small>/房·晚</small></div>
+      </div>
+    </div>
+    <div class="note-line"><b>8人＝4間雙人房。</b>　8/1（週六）為旺日，房源緊、訂越早越好；分 2 筆訂單較容易湊到同層／相鄰房。</div>
+
+    <h3 style="font-family:var(--serif);font-weight:700;font-size:18px;margin:24px 0 12px">飯店實價參考清單</h3>
+    <div class="tbl-card">
+      <div class="table-scroll">
+      <table>
+        <thead><tr><th>定位</th><th>飯店</th><th>區域</th><th>2晚總價</th><th>每人約</th><th>判斷</th><th>地圖</th></tr></thead>
+        <tbody>
+          <tr><td><span class="pill">首選</span></td><td><b>皇家季節酒店－台北南西館</b></td><td>大同／迪化街（近中山）</td><td class="cost">NT$19,802</td><td>NT$2,475</td><td>最貼合中山基地，近大稻埕、寧夏夜市。</td><td><a class="tlink" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=%E7%9A%87%E5%AE%B6%E5%AD%A3%E7%AF%80%E9%85%92%E5%BA%97%20%E5%8F%B0%E5%8C%97%E5%8D%97%E8%A5%BF%E9%A4%A8">地圖</a></td></tr>
+          <tr><td><span class="pill">首選</span></td><td>所在行旅2館－渡咕所在 UrbanAbode2-DUGU</td><td>台北車站</td><td class="cost">NT$19,296</td><td>NT$2,412</td><td>交通最方便、價格漂亮，離站最順。</td><td><a class="tlink" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=UrbanAbode2-DUGU%20Taipei">地圖</a></td></tr>
+          <tr><td><span class="pill gray">備選</span></td><td>所在行旅1館－小所在</td><td>台北車站</td><td class="cost">NT$21,111</td><td>NT$2,639</td><td>位置好，適合多人分房。</td><td><a class="tlink" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=%E6%89%80%E5%9C%A8%E8%A1%8C%E6%97%85%EF%BC%91%E9%A4%A8%20%E5%B0%8F%E6%89%80%E5%9C%A8">地圖</a></td></tr>
+          <tr><td><span class="pill gray">中高價</span></td><td>台北北門世民酒店 citizenM</td><td>北門／西門</td><td class="cost">NT$29,600</td><td>NT$3,700</td><td>北門、西門、台北車站皆近。</td><td><a class="tlink" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=citizenM%20Taipei%20North%20Gate">地圖</a></td></tr>
+          <tr><td><span class="pill gray">中高價</span></td><td>台北西門町意舍 amba</td><td>西門町</td><td class="cost">NT$31,416</td><td>NT$3,927</td><td>吃逛最方便，週末熱區。</td><td><a class="tlink" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=amba%20Taipei%20Ximending">地圖</a></td></tr>
+          <tr><td><span class="pill alt">不優先</span></td><td>樂樂旅</td><td>蘆洲</td><td class="cost">NT$27,792</td><td>NT$3,474</td><td>評價高，但離市中心較遠。</td><td><a class="tlink" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=%E6%A8%82%E6%A8%82%E6%97%85%20%E8%98%86%E6%B4%B2">地圖</a></td></tr>
+        </tbody>
+      </table>
+      </div>
+    </div>
+    <div class="note-line">建議下訂順序：<b>皇家季節南西館</b>（最貼基地）→ 所在行旅2館 → 所在行旅1館 → 北門世民酒店。價格為 2026-06-06 查詢之參考值，會浮動，訂房前務必重新確認。</div>
+
+    <h3 style="font-family:var(--serif);font-weight:700;font-size:18px;margin:24px 0 12px">住宿下訂檢查表</h3>
+    <div class="tbl-card">
+      <div class="table-scroll">
+      <table>
+        <thead><tr><th>檢查項目</th><th>確認重點</th><th>風險</th></tr></thead>
+        <tbody>
+          <tr><td><b>房型</b></td><td>確認 4 間雙人房，或可接受 2 大房／家庭房組合。</td><td>現場床型不符。</td></tr>
+          <tr><td><b>同樓層</b></td><td>訂房備註請飯店盡量安排同樓層或相鄰房間。</td><td>8 人集合不便。</td></tr>
+          <tr><td><b>寄放行李</b></td><td>入住前、退房後是否可免費寄放。</td><td>第三天拖行李跑景點。</td></tr>
+          <tr><td><b>取消條款</b></td><td>確認免費取消期限與付款方式。</td><td>行程異動損失。</td></tr>
+          <tr><td><b>櫃檯時間</b></td><td>是否 24 小時櫃檯或自助入住。</td><td>晚到入住麻煩。</td></tr>
+          <tr><td><b>交通距離</b></td><td>實際步行到捷運站建議 10 分鐘內。</td><td>8 人移動時間被拉長。</td></tr>
+        </tbody>
+      </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ DAY 1 ============ -->
+  <section id="d1">
+    <div class="day" style="--accent:var(--d1)">
+      <div class="day-head">
+        <div class="dots"><b></b><b></b><b></b></div>
+        <div class="dnum">Day 1</div>
+        <div class="dwhen">7 / 31（五）</div>
+        <div class="dtitle">抵達 · 西區暖身</div>
+        <div class="dnarr">老屋街屋與夜市小吃，輕鬆開場。</div>
+      </div>
+      <div class="stops">
+        <div class="stop logi">
+          <div class="rail"><span class="dot soft"></span></div>
+          <div class="card-body">
+            <div class="ctop"><span class="time">午後</span></div>
+            <div class="place">飯店 Check-in</div>
+            <p class="note">寄行李、各自辦悠遊卡，整裝出發。如尚未可入住先寄行李。</p>
+            <div class="mrow"><span class="mrt">視抵達點（見「接運」）</span></div>
+          </div>
+        </div>
+        <div class="stop">
+          <div class="rail"><span class="dot"></span></div>
+          <div class="card-body">
+            <div class="ctop"><span class="time">15:00</span><span class="dur">約90分</span><span class="rate">4.3</span></div>
+            <div class="place">大稻埕 · 迪化街<span class="tags"><span class="tag">文青</span><span class="tag">歷史</span></span></div>
+            <p class="hours">店家約 09:00–20:00（多數 18:00 後陸續打烊）</p>
+            <p class="note">街屋老屋、永樂布市、霞海城隍廟、文青咖啡，南北貨與茶葉伴手禮一次補齊。</p>
+            <div class="mrow"><span class="mrt">中山站步行約15分</span><a class="maps-btn" target="_blank" rel="noopener" href="https://maps.google.com/?cid=8859018979726397909">地圖</a></div>
+          </div>
+        </div>
+        <div class="stop">
+          <div class="rail"><span class="dot"></span></div>
+          <div class="card-body">
+            <div class="ctop"><span class="time">18:00</span><span class="dur">約90分</span><span class="rate">4.2</span></div>
+            <div class="place">寧夏夜市<span class="tags"><span class="tag">夜市美食</span></span></div>
+            <p class="hours">17:00–23:30</p>
+            <p class="note">圓環蚵仔煎、劉芋仔、麻油雞，必比登推薦小吃集中，晚餐主場。8 人建議 2–3 人分組排隊再集合。</p>
+            <div class="mrow"><span class="mrt">迪化街步行10–15分</span><a class="maps-btn" target="_blank" rel="noopener" href="https://maps.google.com/?cid=11738230280794280116">地圖</a></div>
+          </div>
+        </div>
+        <div class="stop logi">
+          <div class="rail"><span class="dot soft"></span></div>
+          <div class="card-body">
+            <div class="ctop"><span class="time">夜</span></div>
+            <div class="place">中山商圈</div>
+            <p class="note">誠品南西、赤峰街、咖啡，散步回飯店。</p>
+            <div class="mrow"><span class="mrt">步行</span></div>
+          </div>
+        </div>
+        <div class="alt-box">
+          <div class="alt-h"><span class="b">夜間選配</span>還想逛？西門町 · 紅樓</div>
+          <p>年輕族群可續攤西門町：宵夜、飲料、商店集中，紅樓周邊熱鬧。中山站搭綠線可達。
+          <a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=%E8%A5%BF%E9%96%80%E7%94%BA">西門町地圖</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ DAY 2 ============ -->
+  <section id="d2">
+    <div class="day" style="--accent:var(--d2)">
+      <div class="day-head">
+        <div class="dots"><b></b><b></b><b></b><b></b><b></b></div>
+        <div class="dnum">Day 2</div>
+        <div class="dwhen">8 / 1（六）</div>
+        <div class="dtitle">信義 · 東區全日</div>
+        <div class="dnarr">歷史 → 美食 → 購物 → 黃昏 → 夜市，火力全開。</div>
+      </div>
+      <div class="stops">
+        <div class="stop">
+          <div class="rail"><span class="dot"></span></div>
+          <div class="card-body">
+            <div class="ctop"><span class="time">09:00</span><span class="dur">約75分</span><span class="rate">4.5</span></div>
+            <div class="place">中正紀念堂 · 自由廣場<span class="tags"><span class="tag">歷史</span></span></div>
+            <p class="hours">09:00–18:00　·　整點有衛兵交接</p>
+            <p class="note">兩廳院建築與歷史展，廣場開闊好拍。週六建議早出門避人潮。</p>
+            <div class="mrow"><span class="mrt">紅線直達中正紀念堂站</span><a class="maps-btn" target="_blank" rel="noopener" href="https://maps.google.com/?cid=4893446054581594546">地圖</a></div>
+          </div>
+        </div>
+        <div class="stop">
+          <div class="rail"><span class="dot"></span></div>
+          <div class="card-body">
+            <div class="ctop"><span class="time">11:00</span><span class="dur">約120分</span></div>
+            <div class="place">永康街商圈<span class="tags"><span class="tag">文青</span><span class="tag">美食</span></span></div>
+            <p class="hours">店家約 11:30 起</p>
+            <p class="note">鼎泰豐（信義路創始店）、芒果冰、小吃午餐，文青小店穿插。熱門店 8 人建議拆組或早到。</p>
+            <div class="mrow"><span class="mrt">東門站步行約5分</span><a class="maps-btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E6%B0%B8%E5%BA%B7%E8%A1%97">地圖</a></div>
+          </div>
+        </div>
+        <div class="stop">
+          <div class="rail"><span class="dot"></span></div>
+          <div class="card-body">
+            <div class="ctop"><span class="time">14:00</span><span class="dur">約180分</span><span class="rate">4.4</span></div>
+            <div class="place">台北101 · 信義商圈<span class="tags"><span class="tag">購物百貨</span></span></div>
+            <p class="hours">11:00–22:00（週六）</p>
+            <p class="note">新光三越 / 微風南山 / 101 Mall 一帶逛足，四四南村文創就在隔壁。冷氣最穩的避暑時段。</p>
+            <div class="mrow"><span class="mrt">至台北101/世貿站</span><a class="maps-btn" target="_blank" rel="noopener" href="https://maps.google.com/?cid=12449305195821862972">地圖</a></div>
+          </div>
+        </div>
+        <div class="stop">
+          <div class="rail"><span class="dot opt"></span></div>
+          <div class="card-body">
+            <div class="ctop"><span class="time">選配</span><span class="dur">約90分</span></div>
+            <div class="place">松山文創園區<span class="tags"><span class="tag opt">避暑選配</span></span></div>
+            <p class="hours">園區戶外全日 · 展覽依檔期；誠品生活松菸營業中</p>
+            <p class="note">若午後太熱或想看展，可在 101 與象山之間插入松菸（誠品生活松菸＋文創展），室內避暑、餐飲選擇多。</p>
+            <div class="mrow"><span class="mrt">國父紀念館站／信義區內短程</span><a class="maps-btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=%E6%9D%BE%E5%B1%B1%E6%96%87%E5%89%B5%E5%9C%92%E5%8D%80">地圖</a></div>
+          </div>
+        </div>
+        <div class="stop">
+          <div class="rail"><span class="dot"></span></div>
+          <div class="card-body">
+            <div class="ctop"><span class="time">17:30</span><span class="dur">約90分</span><span class="rate">4.8</span></div>
+            <div class="place">象山親山步道<span class="tags"><span class="tag">自然景觀</span></span></div>
+            <p class="hours warn">24h 開放　·　日落約 18:40，黃昏上山避正午高溫</p>
+            <p class="note">20–30 分登「六巨石」，拍 101 天際線最佳點。帶水、防蚊液。怕熱／下雨／長輩同行可改 101 觀景台。</p>
+            <div class="mrow"><span class="mrt">象山站 → 登山口</span><a class="maps-btn" target="_blank" rel="noopener" href="https://maps.google.com/?cid=10410930604789103094">地圖</a></div>
+          </div>
+        </div>
+        <div class="stop">
+          <div class="rail"><span class="dot"></span></div>
+          <div class="card-body">
+            <div class="ctop"><span class="time">19:30</span><span class="dur">約90分</span><span class="rate">4.3</span></div>
+            <div class="place">饒河街夜市<span class="tags"><span class="tag">夜市美食</span></span></div>
+            <p class="hours">17:00–24:00</p>
+            <p class="note">福州胡椒餅、藥燉排骨、紅豆餅，晚餐收尾。雷陣雨備案改信義百貨美食。</p>
+            <div class="mrow"><span class="mrt">象山搭板南線至後山埤，步行10分</span><a class="maps-btn" target="_blank" rel="noopener" href="https://maps.google.com/?cid=4441131439049537270">地圖</a></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ DAY 3 ============ -->
+  <section id="d3">
+    <div class="day" style="--accent:var(--d3)">
+      <div class="day-head">
+        <div class="dots"><b></b><b></b><b></b></div>
+        <div class="dnum">Day 3</div>
+        <div class="dwhen">8 / 2（日）</div>
+        <div class="dtitle">北投 · 收尾離站</div>
+        <div class="dnarr">溫泉區看景，京站採買後離站。</div>
+      </div>
+      <div class="stops">
+        <div class="stop logi">
+          <div class="rail"><span class="dot soft"></span></div>
+          <div class="card-body">
+            <div class="ctop"><span class="time">退房</span></div>
+            <div class="place">飯店退房</div>
+            <p class="note">行李寄存，或拉至京站寄物櫃。</p>
+            <div class="mrow"><span class="mrt">—</span></div>
+          </div>
+        </div>
+        <div class="stop">
+          <div class="rail"><span class="dot"></span></div>
+          <div class="card-body">
+            <div class="ctop"><span class="time">09:30</span><span class="dur">約180分</span><span class="rate">4.5</span></div>
+            <div class="place">新北投溫泉區<span class="tags"><span class="tag">自然</span><span class="tag">歷史</span></span></div>
+            <p class="hours warn">溫泉博物館 10:00–18:00（週一休，8/2 週日開放）</p>
+            <p class="note">溫博館＋北投圖書館綠建築＋地熱谷一線串連；夏天悶熱，以看景為主，泡湯可選千禧湯戶外池。</p>
+            <div class="mrow"><span class="mrt">紅線 → 北投 → 新北投支線</span><a class="maps-btn" target="_blank" rel="noopener" href="https://maps.google.com/?cid=12533956645974968892">地圖</a></div>
+          </div>
+        </div>
+        <div class="stop">
+          <div class="rail"><span class="dot"></span></div>
+          <div class="card-body">
+            <div class="ctop"><span class="time">13:00</span><span class="dur">約120分</span><span class="rate">4.2</span></div>
+            <div class="place">京站時尚廣場<span class="tags"><span class="tag">購物</span></span></div>
+            <p class="hours">11:00–21:30（週日）</p>
+            <p class="note">台北車站正上方，最後伴手禮與用餐、取行李後直接離站。返程前 30–40 分鐘回到車站。</p>
+            <div class="mrow"><span class="mrt">北投搭紅線直達台北車站</span><a class="maps-btn" target="_blank" rel="noopener" href="https://maps.google.com/?cid=14387500080804131345">地圖</a></div>
+          </div>
+        </div>
+        <div class="stop logi">
+          <div class="rail"><span class="dot soft"></span></div>
+          <div class="card-body">
+            <div class="ctop"><span class="time">下午</span></div>
+            <div class="place">離站</div>
+            <p class="note">HSR / 台鐵 / 機場捷運，京站直接連通台北車站。</p>
+            <div class="mrow"><span class="mrt">—</span></div>
+          </div>
+        </div>
+        <div class="alt-box">
+          <div class="alt-h"><span class="b">替代行程</span>偏好經典文化？故宮 · 士林</div>
+          <p>第一次來台北或長輩同行，可把北投換成<b>國立故宮博物院</b>：上午看院藏（室內冷氣穩定），中午回士林／劍潭用餐，再回台北車站離站。注意故宮無捷運直達，需<b>捷運＋公車</b>或<b>計程車分 2 台</b>，半天行程較緊。
+          <a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=%E5%9C%8B%E7%AB%8B%E6%95%85%E5%AE%AE%E5%8D%9A%E7%89%A9%E9%99%A2">故宮地圖</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 接運 ============ -->
+  <section id="move">
+    <div class="sec-head"><h2>接運</h2><span class="en">Arrival → 中山</span></div>
+    <div class="tbl-card">
+      <div class="table-scroll">
+      <table>
+        <thead><tr><th>抵達點</th><th>方式</th><th>時間 / 費用（約）</th></tr></thead>
+        <tbody>
+          <tr><td><b>桃園機場</b></td><td>機場捷運 → 台北車站，紅線1站到中山</td><td>40–55 分 / NT$160</td></tr>
+          <tr><td><b>台北車站</b><br><small>HSR / 台鐵</small></td><td>紅線1站或步行</td><td>5–10 分 / NT$20</td></tr>
+          <tr><td><b>松山機場</b></td><td>文湖線 → 忠孝復興轉，或計程車</td><td>15–25 分 / 計程車約 NT$250</td></tr>
+        </tbody>
+      </table>
+      </div>
+    </div>
+    <div class="note-line">8 人團體移動原則：每站先指定<b>捷運出口</b>與集合時間；故宮等需轉乘或拖行李、下雨、夜間回飯店時，分 <b>2 台計程車</b>補強最有效率。</div>
+  </section>
+
+  <!-- ============ 票券 ============ -->
+  <section id="ticket">
+    <div class="sec-head"><h2>交通票券</h2><span class="en">Fares</span></div>
+    <div class="tbl-card">
+      <div class="table-scroll">
+      <table>
+        <thead><tr><th>方案</th><th>適用</th><th>費用</th></tr></thead>
+        <tbody>
+          <tr><td><b>悠遊卡（每人）</b> <span class="pill">推薦</span></td><td>捷運／公車／超商通用，最彈性</td><td>卡費 NT$100＋本行程車資約 NT$300–450</td></tr>
+          <tr><td>北捷 72 小時票</td><td>三天密集搭乘</td><td>NT$380（本行程乘次中等，悠遊卡通常更省）</td></tr>
+        </tbody>
+      </table>
+      </div>
+    </div>
+    <div class="note-line">8 人各辦悠遊卡、按里程付費即可，不必買通票。</div>
+  </section>
+
+  <!-- ============ 餐飲操作 ============ -->
+  <section id="food">
+    <div class="sec-head"><h2>餐飲操作</h2><span class="en">Food · 8-pax ops</span></div>
+    <div class="tbl-card">
+      <div class="table-scroll">
+      <table>
+        <thead><tr><th>日期</th><th>餐別</th><th>區域</th><th>建議吃法</th><th>8人操作</th></tr></thead>
+        <tbody>
+          <tr><td>Day 1</td><td>晚餐</td><td>寧夏夜市</td><td>蚵仔煎、雞肉飯、麻油雞、燒麻糬。</td><td>2–3 人分組排隊，找集合點一起吃。</td></tr>
+          <tr><td>Day 2</td><td>午餐</td><td>永康街</td><td>小籠包、牛肉麵、芒果冰。</td><td>熱門店早到或拆組。</td></tr>
+          <tr><td>Day 2</td><td>晚餐</td><td>饒河街夜市</td><td>胡椒餅、藥燉排骨、紅豆餅。</td><td>分組買；雨天改信義百貨美食街。</td></tr>
+          <tr><td>Day 3</td><td>午餐</td><td>京站／士林</td><td>北投線回程於京站；走故宮替代則士林。</td><td>8 人找有座位的店。</td></tr>
+        </tbody>
+      </table>
+      </div>
+    </div>
+    <div class="note-line">通則：夜市與小吃不建議 8 人同排一攤，<b>2–4 人分組</b>買再集合；坐式餐廳（如鼎泰豐、101 餐廳）建議<b>先訂位</b>。</div>
+  </section>
+
+  <!-- ============ 預算 ============ -->
+  <section id="budget">
+    <div class="sec-head"><h2>預算</h2><span class="en">Budget · per person</span></div>
+    <div class="tbl-card">
+      <div class="table-scroll">
+      <table>
+        <thead><tr><th>項目</th><th>每人預估（NT$）</th><th>備註</th></tr></thead>
+        <tbody>
+          <tr><td>住宿（2晚 · 2人1房）</td><td class="cost">2,400 – 4,000</td><td>4 房 2 晚，依實際房價浮動。</td></tr>
+          <tr><td>餐飲（夜市 / 小吃為主）</td><td class="cost">1,500 – 3,500</td><td>夜市＋簡餐＋一餐較好餐廳。</td></tr>
+          <tr><td>交通（悠遊卡）</td><td class="cost">300 – 500</td><td>捷運、公車為主，少量計程車。</td></tr>
+          <tr><td>門票 / 雜支（多數免費）</td><td class="cost">0 – 600</td><td>故宮 NT$350、101 觀景台另計。</td></tr>
+        </tbody>
+        <tfoot>
+          <tr><td>合計 / 人</td><td class="cost">約 4,700 – 8,600</td><td>不含外縣市往返台北。</td></tr>
+          <tr><td>8 人總計</td><td class="cost">約 38,000 – 68,000</td><td>依餐廳、房型、展覽調整。</td></tr>
+        </tfoot>
+      </table>
+      </div>
+    </div>
+    <div class="note-line">台北 101 觀景台另計約 NT$600 / 人（選配）。</div>
+  </section>
+
+  <!-- ============ 備案 ============ -->
+  <section id="backup">
+    <div class="sec-head"><h2>雨天／高溫備案</h2><span class="en">Backup · rain &amp; heat</span></div>
+    <div class="tbl-card">
+      <div class="table-scroll">
+      <table>
+        <thead><tr><th>原行程</th><th>替代方案</th><th>原因</th></tr></thead>
+        <tbody>
+          <tr><td>大稻埕戶外散步</td><td>台北車站地下街＋京站</td><td>減少戶外曝曬或淋雨。</td></tr>
+          <tr><td>象山夜景</td><td>台北101 觀景台</td><td>不怕下雨，冷氣穩定。</td></tr>
+          <tr><td>北投地熱谷戶外</td><td>溫博館＋北投圖書館（室內）</td><td>室內化，避開正午高溫。</td></tr>
+          <tr><td>饒河／寧夏夜市</td><td>信義百貨美食街／京站</td><td>雷陣雨時的室內備案。</td></tr>
+        </tbody>
+      </table>
+      </div>
+    </div>
+    <div class="note-line"><b>現場決策建議：</b>體感太高時，下午 2–4 點盡量排室內（百貨、溫博館、誠品松菸）；戶外拍照改上午或傍晚。</div>
+  </section>
+
+  <!-- ============ 注意事項 ============ -->
+  <section id="tips">
+    <div class="sec-head"><h2>注意事項</h2><span class="en">Notes</span></div>
+    <div class="tbl-card">
+      <div class="table-scroll">
+      <table>
+        <tbody>
+          <tr><td style="width:88px"><b>天氣</b></td><td>7–8 月 33–36°C、濕度高，午後常雷陣雨且為颱風季；備折傘/雨衣，出發前查中央氣象署即時預報與颱風動態。</td></tr>
+          <tr><td><b>象山</b></td><td>日落約 18:40，黃昏上山避正午高溫；蚊多，帶防蚊液。</td></tr>
+          <tr><td><b>北投</b></td><td>夏天泡湯體感悶熱，建議以地熱谷 / 圖書館 / 溫博館看景為主。</td></tr>
+          <tr><td><b>故宮（替代）</b></td><td>無捷運直達，需捷運＋公車或計程車分 2 台；半天行程較緊，建議與北投二擇一。</td></tr>
+          <tr><td><b>人潮</b></td><td>8/1（六）夜市與信義人最多，貴重物品防扒；8 人建議分 2 小組行動較靈活。</td></tr>
+        </tbody>
+      </table>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="big">祝旅途順利 🧳</div>
+    台北 3天2夜 · 8人自由行（綜合版）　|　資料整理日 2026-06-06，飯店價格、營業時間與票價請以現場 / 官方為準<br>
+    出發前查詢 <a href="https://www.cwa.gov.tw/" target="_blank" rel="noopener">中央氣象署</a> 天氣與颱風動態
+  </div>
+</footer>
+
+<script>
+  // 1) 導覽列 active 高亮（IntersectionObserver，無需網路）
+  (function(){
+    var links = Array.prototype.slice.call(document.querySelectorAll('.bar-in a'));
+    var map = {};
+    links.forEach(function(a){ map[a.getAttribute('href').slice(1)] = a; });
+    var sections = links.map(function(a){ return document.getElementById(a.getAttribute('href').slice(1)); }).filter(Boolean);
+
+    var obs = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          links.forEach(function(l){ l.classList.remove('active'); });
+          var id = en.target.id;
+          if(map[id]) map[id].classList.add('active');
+        }
+      });
+    }, { rootMargin: '-45% 0px -50% 0px', threshold: 0 });
+
+    sections.forEach(function(s){ obs.observe(s); });
+  })();
+
+  // 2) 列印 / PDF
+  document.getElementById('btnPrint').addEventListener('click', function(){ window.print(); });
+
+  // 3) 緊湊模式切換
+  document.getElementById('btnDense').addEventListener('click', function(){
+    var on = document.body.classList.toggle('dense');
+    this.classList.toggle('on', on);
+    this.textContent = on ? '▤ 標準模式' : '▤ 緊湊模式';
+  });
+</script>
+</body>
+</html>
